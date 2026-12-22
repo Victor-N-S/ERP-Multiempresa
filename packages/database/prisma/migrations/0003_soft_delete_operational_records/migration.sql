@@ -1,0 +1,21 @@
+ALTER TABLE "Customer" ADD COLUMN "deletedAt" TIMESTAMP(3);
+ALTER TABLE "Supplier" ADD COLUMN "deletedAt" TIMESTAMP(3);
+ALTER TABLE "Product" ADD COLUMN "deletedAt" TIMESTAMP(3);
+ALTER TABLE "StockItem" ADD COLUMN "deletedAt" TIMESTAMP(3);
+ALTER TABLE "CashRegister" ADD COLUMN "deletedAt" TIMESTAMP(3);
+ALTER TABLE "Sale" ADD COLUMN "deletedAt" TIMESTAMP(3);
+ALTER TABLE "Delivery" ADD COLUMN "deletedAt" TIMESTAMP(3);
+ALTER TABLE "AccountReceivable" ADD COLUMN "deletedAt" TIMESTAMP(3);
+ALTER TABLE "Quote" ADD COLUMN "deletedAt" TIMESTAMP(3);
+ALTER TABLE "ServiceOrder" ADD COLUMN "deletedAt" TIMESTAMP(3);
+
+CREATE INDEX "Customer_organizationId_deletedAt_idx" ON "Customer"("organizationId", "deletedAt");
+CREATE INDEX "Supplier_organizationId_deletedAt_idx" ON "Supplier"("organizationId", "deletedAt");
+CREATE INDEX "Product_organizationId_deletedAt_idx" ON "Product"("organizationId", "deletedAt");
+CREATE INDEX "StockItem_organizationId_deletedAt_idx" ON "StockItem"("organizationId", "deletedAt");
+CREATE INDEX "CashRegister_organizationId_deletedAt_idx" ON "CashRegister"("organizationId", "deletedAt");
+CREATE INDEX "Sale_organizationId_deletedAt_idx" ON "Sale"("organizationId", "deletedAt");
+CREATE INDEX "Delivery_organizationId_deletedAt_idx" ON "Delivery"("organizationId", "deletedAt");
+CREATE INDEX "AccountReceivable_organizationId_deletedAt_idx" ON "AccountReceivable"("organizationId", "deletedAt");
+CREATE INDEX "Quote_organizationId_deletedAt_idx" ON "Quote"("organizationId", "deletedAt");
+CREATE INDEX "ServiceOrder_organizationId_deletedAt_idx" ON "ServiceOrder"("organizationId", "deletedAt");

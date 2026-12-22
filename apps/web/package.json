@@ -1,0 +1,16 @@
+{
+  "name": "@alan/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint app",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": { "next": "^15.4.6", "react": "^19.1.1", "react-dom": "^19.1.1" },
+  "devDependencies": { "@playwright/test": "^1.54.2", "@types/node": "^24.2.1", "@types/react": "^19.1.10", "@types/react-dom": "^19.1.7", "vitest": "^3.2.4" }
+}

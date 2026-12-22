@@ -1,0 +1,3 @@
+ALTER TABLE "StockItem"
+ADD COLUMN "minimumStock" DECIMAL(18,3) NOT NULL DEFAULT 0,
+ADD COLUMN "lowStockAlertEnabled" BOOLEAN NOT NULL DEFAULT false;

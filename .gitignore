@@ -1,0 +1,14 @@
+node_modules/
+.pnpm-store/
+.next/
+dist/
+coverage/
+.env
+.env.local
+*.log
+*.tsbuildinfo
+uploads/
+backups/
+playwright-report/
+test-results/
+packages/database/generated/

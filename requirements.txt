@@ -1,0 +1,2 @@
+# Este projeto não possui dependências Python.
+# As dependências do ERP são gerenciadas pelo pnpm e registradas no pnpm-lock.yaml.
